@@ -101,3 +101,10 @@ These scripts examine the results of the size-class coverage. They read the smal
 Shared modules: [cdna_config.py](cdna_config.py) and [config_utils.R](config_utils.R) (configuration) and [bed_utils.py](bed_utils.py) (BED12 reader).
 
 Files produced by the previous French-named version (e.g. `multiexoniques_petits...`, `*.exclusif_apparie.bed`, and `cDNA_Maison_*`) must be regenerated or renamed to match the new conventions. Figure texts are now in English. Results (BED, TSV, and figures) are not versioned here; check individual scripts' overwrite behavior before rerunning.
+
+## License
+
+This software is distributed under two licenses; you may use it under the terms of either one:
+
+- GNU General Public License v3: [LICENSE.txt](LICENSE.txt)
+- CeCILL v2 (French free software license): [LICENSE-CeCILL.txt](LICENSE-CeCILL.txt)
