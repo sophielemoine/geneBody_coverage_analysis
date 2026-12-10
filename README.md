@@ -9,6 +9,14 @@ Scripts to compare the 5′→3′ gene body coverage of several long-read RNA-s
 - Docker and the RSeQC image named in `[rseqc] image` of the configuration file, available locally.
 - Access to the configured analysis directories and their BAM, index, BED, expression, and Sequali inputs.
 
+Install the Python dependencies in your chosen Python environment:
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+R and Docker are installed separately.
+
 ## Configuration
 
 Copy `config.example.ini` to `config.ini` and edit it. Set `[paths] analyses_dir` to the root containing the project directories; `[projects]` maps each project label to its directory name. Set `[reference] project` to the label whose BAM directory contains the reference BED files, and `bed_stem` to their common prefix. The `[layout]` section gives, relative to each project directory, the directories of the BAM files and their indexes (`bam_dir`), the expression tables (`expression_dir`) and the Sequali reports (`sequali_dir`), `[samples]` maps each sample label (used in figures and options such as `--samples`) to the identifier found in file names, and `[files]` gives the file name patterns (`{id}` = identifier, `{label}` = label; patterns with `*` are globs matching one file per sample) for BAM, expression table, Sequali JSON and global RSeQC result. `[reference] sample` is the sample whose expression table maps transcripts to genes, and `[rseqc] image` names the Docker image. These are the only places where paths, directory and file names, sample identifiers and the image are defined. An existing `config.ini` must receive the `[samples]` and `[files]` sections and `[reference] sample` from `config.example.ini`.
